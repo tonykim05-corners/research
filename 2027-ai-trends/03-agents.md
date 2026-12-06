@@ -87,16 +87,15 @@
 - **확신도**: 하~중 (프로토콜 존재는 확실하지만 실거래 규모 데이터가 거의 없고, 관련 출처 대부분이 결제 벤더 블로그)
 - **관찰할 신호**: UCP·ACP의 AAIF 이관 여부, 카드 네트워크(Visa·Mastercard)의 에이전트 결제 토큰 상용화, 대형 리테일러의 UCP 엔드포인트 공개, 에이전트 결제 분쟁·사기 처리 규칙
 
-### 8. 엔터프라이즈 앱의 '임베디드 에이전트'화와 과금 모델 전환
-- **설명**: SaaS 벤더들은 개별 앱(영업·서비스·마케팅)을 데이터, 로직, 에이전트로 이루어진 단일 아키텍처로 묶고 있습니다. Salesforce는 Dreamforce 2026(9월)에서 'AIforce'와 Anthropic과의 'Claudeforce'를 발표했고, Forrester는 이를 Salesforce의 가장 완결된 '에이전틱 엔터프라이즈' 비전으로 평가했습니다 [검색 요약]. Forrester는 2027년 임베디드 에이전트가 주류가 되겠지만 "앱을 넘나드는 자율 에이전트를 쓰는 기업은 10% 미만"일 것으로 예측합니다 [검색 요약]. 과금 쪽에서는 HubSpot이 2026년 4월 에이전트를 성과 기반(해결된 대화당 0.50달러, 적격 리드당 1달러)으로 전환했고, Intercom Fin은 해결당 0.99달러를 받습니다. 반면 BCG는 급격한 전환의 위험을 경고하며 하이브리드(좌석 + 크레딧)가 현실적 주류라고 봅니다 [검색 요약].
+### 8. 엔터프라이즈 앱의 '임베디드 에이전트'화
+- **설명**: SaaS 벤더들은 개별 앱(영업·서비스·마케팅)을 데이터, 로직, 에이전트로 이루어진 단일 아키텍처로 묶고 있습니다. Salesforce는 Dreamforce 2026(9월)에서 'AIforce'와 Anthropic과의 'Claudeforce'를 발표했고, Forrester는 이를 Salesforce의 가장 완결된 '에이전틱 엔터프라이즈' 비전으로 평가했습니다 [검색 요약]. Forrester는 2027년 임베디드 에이전트가 주류가 되겠지만 "앱을 넘나드는 자율 에이전트를 쓰는 기업은 10% 미만"일 것으로 예측합니다 [검색 요약]. (과금 모델 전환은 경계 규칙에 따라 04-industry.md 트렌드 6에서 다룹니다.)
 - **근거**:
   - Forrester, "From CRM to the agentic enterprise: Salesforce's biggest Dreamforce 2026 reveals", 2026-09, https://www.forrester.com/blogs/from-crm-to-the-agentic-enterprise-salesforces-biggest-dreamforce-2026-reveals/ [검색 요약]
   - Forrester, "Predictions 2027: The outcome economy hits enterprise software, and reality hits back", 2026, https://www.forrester.com/blogs/predictions-2027-the-outcome-economy-hits-enterprise-software-and-reality-hits-back/ [검색 요약]
-  - BCG, "SaaS pricing must change for agentic AI", 2026, https://www.bcg.com/publications/2026/saas-pricing-must-change-agentic-ai [검색 요약]
   - Salesforce, "Dreamforce 2026 announcements", 2026-09, https://www.salesforce.com/blog/dreamforce-2026-announcements/ [검색 요약]
-- **2027 전망**: 엔터프라이즈 플랫폼의 경쟁 단위가 '앱'에서 '앱 데이터·권한에 결합된 에이전트'로 바뀌고, 과금은 좌석제 위에 에이전트 사용량·성과 과금을 얹은 하이브리드가 표준이 될 것으로 봅니다(전망). Gartner 2026년 9월 예측도 런타임 비용 통제와 추론 경로 텔레메트리를 AI 플랫폼의 핵심 요건으로 권고합니다 [검색 요약].
+- **2027 전망**: 엔터프라이즈 플랫폼의 경쟁 단위가 '앱'에서 '앱 데이터·권한에 결합된 에이전트'로 바뀔 것으로 봅니다(전망). Gartner 2026년 9월 예측도 런타임 비용 통제와 추론 경로 텔레메트리를 AI 플랫폼의 핵심 요건으로 권고합니다 [검색 요약].
 - **확신도**: 중 (방향은 여러 애널리스트가 일치하지만 속도에 대한 견해가 엇갈림)
-- **관찰할 신호**: 주요 SaaS의 결산 발표에서 좌석 수와 에이전트 사용량 지표가 분리 공시되는지, 성과 과금 상품 확대, 에이전트 비용 폭주로 인한 계약 재협상 사례
+- **관찰할 신호**: 앱을 넘나드는 에이전트를 운영하는 기업 비율, 주요 SaaS의 에이전트 아키텍처 통합 발표, 에이전트 런타임 비용 통제 기능의 표준 탑재 여부
 
 ## 불확실성·반론
 - **프로젝트 실패율**: Gartner는 2025년 6월 "2027년 말까지 에이전틱 AI 프로젝트의 40% 이상이 비용·가치 불명확·리스크 통제 미흡으로 취소될 것"이라고 예측했고, 2026년 11월 'Predicts 2027' 초록에서도 비용 급증, 환각, 프로세스 가시성 부족을 ROI 위협으로 꼽았습니다 [검색 요약]. Forrester도 2027년에 "최소 3개 유명 기업이 대표 AI 배포를 철회 또는 1년 연기"하고 "CIO의 절반 이상이 AI ROI 목표를 놓칠 것"으로 예측합니다 [검색 요약].
@@ -107,6 +106,7 @@
 - **벤더 수치 의존**: 이 보고서의 채택 지표(Agent 365 5천만 에이전트, Skills 설치 2.8억 건 등) 상당수가 벤더 자체 발표입니다. 또한 WebFetch 차단으로 상당수 출처를 원문 대조하지 못했습니다.
 
 ## 타 팀 전달
+- (industry) SaaS 에이전트 성과 과금 사례: HubSpot 해결 대화당 0.50달러·적격 리드당 1달러(2026-04), Intercom Fin 해결당 0.99달러, BCG는 하이브리드(좌석+크레딧)가 주류라고 봄 → 04-industry.md 트렌드 6으로 이관
 - [industry] Anthropic 연환산 매출: 2026년 2월 140억 달러, Claude Code 25억 달러 이상(Anthropic 발표). 4월 300억 달러(VentureBeat). 10월 약 800억 달러는 Sacra 추정으로 미검증.
 - [industry] Gartner: 2030년까지 엔터프라이즈 SaaS 지출의 40% 이상이 사용량·에이전트·성과 기반 과금으로 이동(2차 인용). Forrester: 2027년 B2B 구매의 75%에 에이전트 관여.
 - [industry] Google Gemini Enterprise 유료 MAU가 2026년 1분기 전분기 대비 40% 성장(구글 발표). Xero는 Agentforce로 고객 문의 60%를 해결했다고 함.
